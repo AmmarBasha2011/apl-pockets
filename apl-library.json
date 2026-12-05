@@ -1,0 +1,20 @@
+{
+  "name": "pockets",
+  "package": "pockets",
+  "version": "1.0.0",
+  "title": "مكتبة pockets — مكتبة pockets للغة APL للغة APL",
+  "description": "مكتبة pockets للغة APL. كلمات عربية للغة APL تلف حزمة pockets.",
+  "entry": "pockets_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pockets"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pockets"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pockets"
+}
