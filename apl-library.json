@@ -3,7 +3,7 @@
  "package": "pockets",
  "version": "1.0.0",
  "title": "مكتبة pockets للغة APL",
- "description": "مكتبة pockets للغة APL. كلمات عربية للغة APL تلف حزمة pockets.",
+ "description": "أدوات بايثون مساعدة بأسماء عربية: التواريخ والزخارف والمكرّرات.",
  "entry": "pockets_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
